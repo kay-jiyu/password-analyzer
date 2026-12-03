@@ -1,1 +1,1 @@
-A password strength analyzer written in C, designed to evaluate password complexity, entropy, and security weaknesses through a web-based interface.
+Analyseur de robustesse des mots de passe développé en C, permettant d'évaluer la complexité, de calculer l'entropie et d'identifier les faiblesses de sécurité via une interface web intuitive.
